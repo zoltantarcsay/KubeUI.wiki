@@ -6,8 +6,9 @@
   - Lists update live through `kubectl` watches.
 - Right-click a row for Browse Files, Show Logs, Open Shell, Open Shell in Terminal, Show YAML,
   Describe, Scale, Restart, Copy Name and Delete. Destructive actions confirm and name the context.
-- Double-click a pod to browse its files, or an Argo CD application to open it. Other kinds show
-  their YAML.
+- The Resource menu has shortcuts for the selected row: Show YAML (⌘Y), Describe (⌘D), and for pods
+  Browse Files (⌘B), Show Logs (⌘L), Open Shell (⌘T) and Open Shell in Terminal (⇧⌘T).
+- Double-click a row to show its YAML, or an Argo CD application to open it.
 - Search filters by name. ⌘R reloads, and ⌘N opens another window with its own context.
 
 ### Inspector

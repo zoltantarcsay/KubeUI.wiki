@@ -19,7 +19,7 @@ Each stage lights up as a change moves from an edit to running pods.
    refresh, so you don't wait for its next poll.
 5. **Watch the rollout:** the Argo CD card shows the sync of your commit, and the Cluster card shows
    new pods replacing old ones. **Resources** marks the new pods; right-click one for its logs,
-   files or a shell.
+   files or a shell, or double-click it for its YAML.
 
 ## Values
 
