@@ -50,7 +50,8 @@ a context-following inspector on the right, and a bottom area for output.
 - **Inspector (⌥⌘I):** follows the selection and shows metadata, containers, labels and annotations.
 - **Bottom panel (⇧⌘Y):** like Xcode's debug area, a pane under the list with a drag handle; its height is
   remembered. Logs, Files, YAML and Describe open as tabs, and opening the same item again reuses its
-  tab. Each tab's model outlives tab switches, so log streams and transfers keep running.
+  tab. Each tab's model outlives tab switches, so log streams and transfers keep running. Split Right
+  moves a tab into a side-by-side split rather than copying it, so a pod never streams twice.
   - **Logs:** follows Xcode's console, with output on top and a bottom bar holding the filter field
     and output options. Lines are syntax-highlighted.
   - **Files:** Finder's list view in an `NSOutlineView`. Folders expand in place and are listed

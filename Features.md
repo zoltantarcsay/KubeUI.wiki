@@ -29,6 +29,10 @@ Logs, files, YAML, describe output and shells open as tabs in a panel under the 
 debug area. ⇧⌘Y shows or hides it, and you drag its top edge to resize it. Tabs keep running in the
 background, so logs keep streaming and transfers keep going while you look at something else.
 
+To see up to three tabs side by side, right-click a tab and choose Split Right. Each split has its own
+tabs; Move to Left Split and Move to Right Split move a tab between them, and closing a split's last
+tab closes the split. New tabs open in the split you last clicked a tab in.
+
 ### Files
 
 ![Pod files with Finder-style expandable folders](images/files.png)
